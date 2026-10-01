@@ -10,34 +10,28 @@
 
 ## Projects
 
-**Jump to:** [AI & Machine Learning](#ai--machine-learning) | [Robotics & Systems](#robotics--systems) | [Full-Stack & Web](#full-stack--web) | [DevOps & Infrastructure](#devops--infrastructure) | [Hackathons](#hackathons) | [Notes & Reference](#notes--reference)
+**Jump to:** [AI & Machine Learning](#ai--machine-learning) | [Full-Stack & DevOps](#full-stack--devops) | [Hackathons & Competitions](#hackathons--competitions)
 
 ---
 
 ### AI & Machine Learning
-- [llm-response-cache](https://github.com/SakthiCharukeshS/llm-response-cache) [Semantic Caching Layer for LLM Inference & Response Acceleration]
-- [Physics-Informed-Neural-Networks](https://github.com/SakthiCharukeshS/Physics-Informed-Neural-Networks) [PINNs for Solving Differential Equations & Physical Systems]
-- [Ghost-Convolutions](https://github.com/SakthiCharukeshS/Ghost-Convolutions) [Lightweight Feature Map Generation via Cheap Linear Operations]
-- [multimodal-xai](https://github.com/SakthiCharukeshS/multimodal-xai) [Explainable AI Framework for Multi-Modal Image Classification]
+- [PhysX-MKS-GhostNet](https://github.com/SakthiCharukeshS/PhysX-MKS-GhostNet) [Physics-Informed GhostNet — 16.4 FPS Real-Time Edge Inference on Raspberry Pi 5]
+- [ST-QAN-ViT](https://github.com/SakthiCharukeshS/ST-QAN-ViT) [Spatio-Temporal Quantum Attention Network Vision Transformer]
+- [EngGermanTransformer](https://github.com/SakthiCharukeshS/EngGermanTransformer) [English to German Neural Machine Translation]
+- [FabMind-Semiconductor-AI-v2](https://github.com/SakthiCharukeshS/FabMind-Semiconductor-AI-v2) [AI Solutions for Semiconductor Manufacturing v2]
+- [FabMind-Semiconductor-AI](https://github.com/SakthiCharukeshS/FabMind-Semiconductor-AI) [AI Solutions for Semiconductor Manufacturing]
 
-### Robotics & Systems
-- [stewart-platform-ball-balancing](https://github.com/SakthiCharukeshS/stewart-platform-ball-balancing) [Vision-Guided 6-DOF Stewart Platform with Kinematic Mapping & PID Control]
-- [differential-drive-ros2](https://github.com/SakthiCharukeshS/differential-drive-ros2) [Autonomous Mobile Robot Simulation & Nav2 Integration in ROS2]
-
-### Full-Stack & Web
+### Full-Stack & DevOps
 - [Ekalavya-2.0](https://github.com/SakthiCharukeshS/Ekalavya-2.0) [Agentic Career Intelligence Platform — React, Vite, FastAPI, MCP | Hackathon Winner]
-- [anokha-learning-platform](https://github.com/SakthiCharukeshS/anokha-learning-platform) [Project-Based Learning Management Web Platform]
-
-### DevOps & Infrastructure
+- [llm-response-cache](https://github.com/SakthiCharukeshS/llm-response-cache) [Semantic Caching Layer & Gateway for LLM Response Latency Optimization]
 - [docker-stack-practice](https://github.com/SakthiCharukeshS/docker-stack-practice) [Multi-Service Containerized Deployment with Docker Compose]
+- [basic-ci-cd-pipeline](https://github.com/SakthiCharukeshS/basic-ci-cd-pipeline) [Continuous Integration & Continuous Deployment Workflow]
+- [nitrostack](https://github.com/SakthiCharukeshS/nitrostack) [High-Performance Stack Architecture]
+- [ZoneGuard](https://github.com/SakthiCharukeshS/ZoneGuard) [System Security & Access Control Implementation]
 
-### Hackathons
-- [original-sih-workbench](https://github.com/SakthiCharukeshS/original-sih-workbench) [Smart India Hackathon Workspace & Prototypes]
-- [bharatiya-antariksh-hackathon](https://github.com/SakthiCharukeshS/bharatiya-antariksh-hackathon) [AI Knowledge Retrieval & Scraping Agent]
-
-### Notes & Reference
-- [notes](https://github.com/SakthiCharukeshS/notes) [Engineering, System Design, and Math Notes]
-- [notes-and-learnings](https://github.com/SakthiCharukeshS/notes-and-learnings) [Daily Technical Logs, Curated Concepts, and Algorithms]
+### Hackathons & Competitions
+- [SIH26-Workbench](https://github.com/SakthiCharukeshS/SIH26-Workbench) [Smart India Hackathon 2026 Workspace & Prototypes]
+- [Amazon-ML-Challenge-26](https://github.com/SakthiCharukeshS/Amazon-ML-Challenge-26) [Amazon Machine Learning Challenge 2026 Submission]
 
 ---
 
