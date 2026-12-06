@@ -56,6 +56,7 @@
 - [async-agentic-rag](https://github.com/SakthiCharukeshS/async-agentic-rag) - Multi-agent research API that searches, writes cited reports, and fact-checks itself (LangGraph, Celery, Redis)
 - [pr-review-agent](https://github.com/SakthiCharukeshS/pr-review-agent) - AI pull request reviewer built with Google ADK and Gemini
 - [Ekalavya-2.0](https://github.com/SakthiCharukeshS/Ekalavya-2.0) - Agentic career intelligence platform on a NitroStack MCP server | Hackathon Winner
+- [mini-llm](https://github.com/SakthiCharukeshS/mini-llm) - a GPT built from scratch, then fine-tuned and deployed
 - [llm-response-cache](https://github.com/SakthiCharukeshS/llm-response-cache) - Semantic caching gateway that cuts redundant LLM calls and latency
 
 ### AI Research
