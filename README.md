@@ -58,6 +58,7 @@
 - [Ekalavya-2.0](https://github.com/SakthiCharukeshS/Ekalavya-2.0) - Agentic career intelligence platform on a NitroStack MCP server | Hackathon Winner
 - [mini-llm](https://github.com/SakthiCharukeshS/mini-llm) - a GPT built from scratch, then fine-tuned and deployed
 - [llm-response-cache](https://github.com/SakthiCharukeshS/llm-response-cache) - Semantic caching gateway that cuts redundant LLM calls and latency
+- [video-analyzer](https://github.com/SakthiCharukeshS/video-analyzer) - Paste a video link, get chapters, key terms, study notes and a quiz.
 
 ### AI Research
 - [ST-QAN-ViT](https://github.com/SakthiCharukeshS/ST-QAN-ViT) - Hybrid quantum-classical Vision Transformer for epileptic seizure prediction
