@@ -64,12 +64,14 @@
 - [ST-QAN-ViT](https://github.com/SakthiCharukeshS/ST-QAN-ViT) - Hybrid quantum-classical Vision Transformer for epileptic seizure prediction
 - [FabMind-Semiconductor-AI-v2](https://github.com/SakthiCharukeshS/FabMind-Semiconductor-AI-v2) - Multimodal AI for semiconductor yield prediction and fault detection
 - [PhysX-MKS-GhostNet](https://github.com/SakthiCharukeshS/PhysX-MKS-GhostNet) - Physics-informed GhostNet running at 16.4 FPS on Raspberry Pi 5
+- [EngGermanTransformer](https://github.com/SakthiCharukeshS/EngGermanTransformer) - English-German neural machine translation transformer
 
 ### Systems & DevOps
 - [docker-stack-practice](https://github.com/SakthiCharukeshS/docker-stack-practice) - Multi-service deployment with Docker Compose
 - [basic-ci-cd-pipeline](https://github.com/SakthiCharukeshS/basic-ci-cd-pipeline) - CI/CD workflow with GitHub Actions
 
 ### Hackathons & Competitions
+- [twiggy-genie](https://github.com/SakthiCharukeshS/twiggy-genie) - Hackathon project built with JavaScript
 - [SIH26-Workbench](https://github.com/SakthiCharukeshS/SIH26-Workbench) - Smart India Hackathon 2026 architecture and prototypes
 - [ZoneGuard](https://github.com/SakthiCharukeshS/ZoneGuard) - Guidewire DEVTrails hackathon project
 - [Amazon-ML-Challenge-26](https://github.com/SakthiCharukeshS/Amazon-ML-Challenge-26) - Amazon ML Challenge 2026 submission
